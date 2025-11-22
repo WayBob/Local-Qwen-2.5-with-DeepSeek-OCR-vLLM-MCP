@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "DeepSeekOCR": {
+      "url": "http://your local server ip:your port/mcp",
+      "transport": "streamable_http",
+      "description": "Remote DeepSeek OCR Tool (Running on Lab Server)"
+    }
+  }
+}
+
